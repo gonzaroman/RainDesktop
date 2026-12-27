@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RainDesktop: Live Rain on Your Mac Desktop, Free App</title>
+<meta name="description" content="Make it rain on your Mac. Drops fall behind your windows, bounce off the title bars and run down the sides. With rain sound. Free and open source.">
+<link rel="canonical" href="https://gonzaroman.github.io/RainDesktop/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RainDesktop">
+<meta property="og:title" content="RainDesktop: Live Rain on Your Mac Desktop, Free App">
+<meta property="og:description" content="Make it rain on your Mac. Drops fall behind your windows, bounce off the title bars and run down the sides. With rain sound. Free and open source.">
+<meta property="og:url" content="https://gonzaroman.github.io/RainDesktop/">
+<meta property="og:image" content="https://gonzaroman.github.io/RainDesktop/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "RainDesktop", "description": "Make it rain on your Mac. Drops fall behind your windows, bounce off the title bars and run down the sides. With rain sound. Free and open source.", "url": "https://gonzaroman.github.io/RainDesktop/", "applicationCategory": "DesktopEnhancementApplication", "operatingSystem": "macOS 14 or later", "downloadUrl": "https://github.com/gonzaroman/RainDesktop/releases/latest", "license": "https://opensource.org/license/mit", "image": "https://gonzaroman.github.io/RainDesktop/social-preview.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "sameAs": "https://github.com/gonzaroman/RainDesktop"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it a live wallpaper?", "acceptedAnswer": {"@type": "Answer", "text": "Not quite. You keep your own wallpaper, and the rain falls between it and your windows. That's why the drops can bounce off them."}}, {"@type": "Question", "name": "Does it get in the way of clicks?", "acceptedAnswer": {"@type": "Answer", "text": "No. The rain stays behind your windows, and you use the Mac as always."}}, {"@type": "Question", "name": "Does it slow down my Mac or use a lot of battery?", "acceptedAnswer": {"@type": "Answer", "text": "It's drawn with Metal, on the graphics chip, and halves its frame rate in Low Power Mode. Like anything that moves on the screen, it uses some energy, so you may want to stop it when you're low on battery."}}, {"@type": "Question", "name": "Can I have only the sound, or only the rain?", "acceptedAnswer": {"@type": "Answer", "text": "You can turn the sound down or off and keep the rain. For sound without rain on the screen, see our guide to rain sounds on a Mac."}}, {"@type": "Question", "name": "Does it connect to the internet?", "acceptedAnswer": {"@type": "Answer", "text": "Once a day, to ask GitHub if there's a new version. It sends nothing about you, and you can turn it off."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free and open source, under the MIT license."}}]}]}</script>
+<style>:root{color-scheme:dark;--bg:#0d0a26;--ink:#f0efff;--soft:#b3aedb;--alt:#17123c;--line:#352c70;--link:#9db4ff;--btn:#e9ecff;--btnink:#150f3d;--term:#080618;--r:999px;--ir:12px;--hw:700;--track:-.025em;--body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--head:var(--body)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 var(--body)}
+.w{width:min(1120px,100% - 48px);margin-inline:auto}a{color:var(--link)}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:var(--track);text-wrap:balance;margin:0}p{margin:0;text-wrap:pretty}
+h1{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:var(--hw);line-height:1.02}h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:var(--hw)}
+nav{display:flex;align-items:center;gap:24px;padding:18px 0;font-size:16px;position:relative;z-index:2}nav a{color:inherit;text-decoration:none}nav a:hover{text-decoration:underline}
+nav .n{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto}nav .n img{border-radius:8px}
+.lead{font-size:clamp(1.1rem,1.9vw,1.35rem);line-height:1.5;color:var(--soft);max-width:36em;margin:22px 0 28px}
+.b{display:inline-block;padding:13px 24px;border-radius:var(--r);font-weight:650;text-decoration:none;border:2px solid var(--btn)}
+.b.f{background:var(--btn);color:var(--btnink)}.b.f:hover{filter:brightness(1.12)}.b.o{color:var(--ink);border-color:var(--line)}.b.o:hover{border-color:var(--link)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}.fine{font-size:15px;color:var(--soft);margin-top:16px}
+section{padding:clamp(52px,8vw,100px) 0}.alt{background:var(--alt)}.big{max-width:19em}.big+p{color:var(--soft);font-size:1.15rem;max-width:38em;margin-top:20px}
+.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row p{color:var(--soft);margin-top:14px}
+.row.r{grid-template-columns:7fr 5fr}.row.r>div:first-child{order:2}.row h2{font-size:clamp(1.5rem,2.7vw,2.05rem)}
+.pic img{border-radius:var(--ir);margin-inline:auto}.pic.sh img{box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.18)}.pic.duo{display:flex;gap:18px;justify-content:center}.pic.duo img{width:min(46%,250px);margin:0}
+.pic:not(.duo) img.p{max-width:min(100%,300px)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}.tiles h3{font-size:1.2rem}.tiles p{color:var(--soft);margin-top:8px}.tiles a{font-family:var(--head);font-weight:700;font-size:1.2rem;line-height:1.3}
+.steps{list-style:none;counter-reset:s;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.steps li{counter-increment:s;border-top:4px solid var(--link);padding-top:18px}.steps h3{font-size:1.2rem}.steps h3:before{content:counter(s) ". "}.steps p{color:var(--soft);margin-top:8px}
+code,pre{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}p code,li code,dd code{font-size:.88em;background:var(--alt);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}.alt p code,.alt li code{background:var(--bg)}
+pre{background:var(--term);color:#e4e9f2;border-radius:12px;padding:18px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0 0}.after{margin-top:20px;color:var(--soft)}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:38px clamp(32px,5vw,72px);margin:38px 0 0}dt{font-weight:700;font-size:1.12rem;line-height:1.3}dd{margin:10px 0 0;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;font-size:15px;color:var(--soft)}footer p{margin-bottom:14px}footer .l a{margin-right:22px}.fam{columns:2;gap:40px;list-style:none;padding:0;margin:10px 0 24px}.fam li{margin-bottom:6px;break-inside:avoid}
+article,.end{width:min(720px,100% - 48px);margin-inline:auto}article{padding:clamp(28px,5vw,64px) 0}article h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.08}
+article h2{font-size:clamp(1.35rem,2.6vw,1.7rem);margin-top:48px}article p,article ul,article ol{margin-top:16px}article .lead{margin:20px 0 0}article ol,article ul{padding-left:1.4em}article li{margin-top:8px}article li::marker{color:var(--link);font-weight:700}
+article h3{margin-top:34px;font-size:1.2rem}
+article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(--line),0 14px 40px rgba(0,0,0,.16)}article img.p{max-width:270px}
+.get{background:var(--alt);border-radius:16px;padding:clamp(24px,4vw,36px)}.get h2{font-size:1.45rem}.get>p{color:var(--soft);margin:10px 0 20px}.get .fine{margin:14px 0 0}.more{padding:40px 0 64px}.more h2{font-size:1.25rem}.more ul{padding-left:1.2em}.more li{margin-top:8px}
+@media(max-width:760px){.row,.row.r,.tiles,.steps,dl{grid-template-columns:1fr}.row.r>div:first-child{order:0}.fam{columns:1}nav{gap:16px}.b{padding:12px 18px}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(#1a1250,#2a1b78 70%,#0d0a26)}.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero header{padding:clamp(28px,6vw,72px) 0 clamp(40px,6vw,72px);text-align:center;position:relative}.hero .lead{margin-inline:auto;color:#cfcbf3}.hero .acts{justify-content:center}.hero .b.o{border-color:#6257b8}
+.hero .win{position:relative;margin-bottom:-2px}.hero .win img{border-radius:14px 14px 0 0;box-shadow:0 -10px 80px rgba(120,130,255,.25)}</style>
+</head>
+<body>
+<div class="hero"><canvas aria-hidden="true"></canvas><div class="w"><nav><a class="n" href="./"><img src="icon.png" width="34" height="34" alt="">RainDesktop</a><a href="https://github.com/gonzaroman/RainDesktop">GitHub</a><a href="#install">Install</a></nav><header><h1>Make it rain on your Mac</h1><p class="lead">Rain falls behind your windows, bounces off their title bars and runs down the sides. Leave the Mac alone for a while and it slowly floods.</p><div class="acts"><a class="b f" href="https://github.com/gonzaroman/RainDesktop/releases/latest">Download for Mac</a><a class="b o" href="https://github.com/gonzaroman/RainDesktop">View on GitHub</a></div><p class="fine">Free and open source. macOS 14 or later, Apple silicon and Intel.</p></header>
+<div class="win"><img src="img/rain-on-mac-desktop.webp" width="1600" height="1000" alt="Rain falling on a Mac desktop, behind the windows, and bouncing off their title bars" fetchpriority="high"></div></div></div>
+<script>
+(() => {
+  const c = document.querySelector(".hero canvas"), x = c.getContext("2d"), win = document.querySelector(".win");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let W, H, L, R, T, drops = [], bits = [], last = 0, on = true;
+  const fit = () => { const d = Math.min(devicePixelRatio || 1, 2), b = c.getBoundingClientRect(), w = win.getBoundingClientRect();
+    W = b.width; H = b.height; c.width = W * d; c.height = H * d; x.setTransform(d, 0, 0, d, 0, 0); L = w.left - b.left; R = w.right - b.left; T = w.top - b.top;
+    drops = Array.from({length: Math.min(170, W / 8)}, () => ({x: Math.random() * W, y: Math.random() * H, v: 620 + Math.random() * 480})); };
+  const step = t => { if (!on) return; const dt = Math.min(.04, (t - last) / 1000); last = t; x.clearRect(0, 0, W, H); x.strokeStyle = "rgba(200,210,255,.42)"; x.lineWidth = 1.3; x.beginPath();
+    for (const d of drops) { d.y += d.v * dt; d.x -= 40 * dt; const hit = d.x > L && d.x < R && d.y > T;
+      if (hit || d.y > H) { if (hit && d.y < T + 50 && bits.length < 240) for (let i = 0; i < 3; i++) bits.push({x: d.x, y: T - 1, a: (Math.random() - .5) * 150, b: -60 - Math.random() * 130, l: .5}); d.y = -20; d.x = Math.random() * (W + 60); }
+      else { x.moveTo(d.x, d.y); x.lineTo(d.x + 1.2, d.y - 17); } }
+    x.stroke(); x.fillStyle = "rgba(220,228,255,.8)";
+    bits = bits.filter(b => (b.l -= dt) > 0); for (const b of bits) { b.b += 520 * dt; b.x += b.a * dt; b.y = Math.min(T - 1, b.y + b.b * dt); x.fillRect(b.x, b.y, 1.8, 1.8); }
+    requestAnimationFrame(step); };
+  fit(); addEventListener("resize", fit); addEventListener("load", fit);
+  new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting; if (on && !was) { last = performance.now(); requestAnimationFrame(step); } }).observe(c);
+  requestAnimationFrame(t => { last = t; step(t); });
+})();
+</script>
+<main>
+<section><div class="w"><h2 class="big">It rains on your desktop, not on your work</h2><p>The drops fall on your wallpaper and know where your windows are. They land on them, pool, run to the edges and drip below, but never cover what you're reading.</p></div></section>
+<section style="padding-top:0"><div class="w">
+<div class="row"><div><h2>Drops that really bounce</h2><p>Each drop splits on title bars and rounded corners. The water collects on top of the window, looks for an edge and trickles down the side. With wind, the rain hits the sides too.</p></div><div class="pic sh"><img src="img/water-running-down-window.webp" width="1100" height="800" alt="Close-up of raindrops bouncing on a Mac window and water running down its sides" loading="lazy"></div></div>
+<div class="row r"><div><h2>Walk away and your Mac floods</h2><p>The water rises while you're gone, with waves, light and bubbles. Once it's deep enough, fish swim in. Touch the mouse and it all drains in a second.</p></div><div class="pic sh"><img src="img/flooded-mac-desktop.webp" width="1200" height="750" alt="A Mac desktop half flooded, with bubbles and rain above the water" loading="lazy"></div></div>
+<div class="row"><div><h2>Or start a fight on your windows</h2><p>Mafia mode is off by default. Turn it on and a man in a black suit takes on wave after wave of cartoon gangsters, jumping from window to window. If the screen is flooded, they come by speedboat.</p></div><div class="pic sh"><img src="img/mafia-mode.webp" width="1100" height="700" alt="Mafia mode: a man in a black suit flipping in mid-air between Mac windows while gangsters attack" loading="lazy"></div></div>
+<div class="row r"><div><h2>From drizzle to downpour</h2><p>The panel in the menu bar controls the intensity, wind, bounce and volume. Right-click the cloud to start or stop the rain.</p></div><div class="pic sh"><img class=p src="img/rain-control-panel.webp" width="461" height="1226" alt="RainDesktop&#x27;s control panel, with sliders for rain intensity, wind and sound" loading="lazy"></div></div>
+</div></section>
+<section class="alt"><div class="w"><h2>Quiet where it matters</h2><div class="tiles"><div><h3>Rain sound</h3><p>It's generated live and follows the intensity, with thunder after each flash. It goes silent while another app uses the microphone, so it won't join your calls.</p></div><div><h3>No permissions</h3><p>RainDesktop only reads the outline of your windows. It can't see their content, their titles or what you type.</p></div><div><h3>Light on your Mac</h3><p>The graphics chip draws the rain. In Low Power Mode it drops from 60 to 30 frames per second.</p></div></div></div></section>
+<section><div class="w"><h2>Guides</h2><div class="tiles"><div><a href="rain-wallpaper-mac.html">How to get a rain wallpaper on Mac</a><p>Rain over your own wallpaper, step by step.</p></div><div><a href="rain-sounds-mac.html">How to play rain sounds on a Mac</a><p>With what macOS already has, or with rain you can see.</p></div></div></div></section>
+<section id="install" class="alt"><div class="w"><h2>Install RainDesktop</h2><ol class="steps"><li><h3>Download and unzip</h3><p>Get the .zip from the <a href="https://github.com/gonzaroman/RainDesktop/releases/latest">latest release</a>, open it and drag RainDesktop to Applications.</p></li><li><h3>Allow it the first time</h3><p>Open it. macOS will block it, because the app isn't notarized by Apple. Go to System Settings → Privacy &amp; Security and click <b>Open Anyway</b>.</p></li><li><h3>Click the cloud</h3><p>It appears in the menu bar. That's where you control the rain.</p></li></ol></div></section>
+<section><div class="w"><h2>Questions</h2><dl><div><dt>Is it a live wallpaper?</dt><dd>Not quite. You keep your own wallpaper, and the rain falls between it and your windows. That's why the drops can bounce off them.</dd></div><div><dt>Does it get in the way of clicks?</dt><dd>No. The rain stays behind your windows, and you use the Mac as always.</dd></div><div><dt>Does it slow down my Mac or use a lot of battery?</dt><dd>It's drawn with Metal, on the graphics chip, and halves its frame rate in Low Power Mode. Like anything that moves on the screen, it uses some energy, so you may want to stop it when you're low on battery.</dd></div><div><dt>Can I have only the sound, or only the rain?</dt><dd>You can turn the sound down or off and keep the rain. For sound without rain on the screen, see our guide to rain sounds on a Mac.</dd></div><div><dt>Does it connect to the internet?</dt><dd>Once a day, to ask GitHub if there's a new version. It sends nothing about you, and you can turn it off.</dd></div><div><dt>Is it free?</dt><dd>Yes. It's free and open source, under the MIT license.</dd></div></dl></div></section>
+</main>
+<footer><div class="w"><p class="l"><a href="https://github.com/gonzaroman/RainDesktop">GitHub</a><a href="https://github.com/gonzaroman/RainDesktop/issues">Report a problem</a><a href="https://github.com/gonzaroman/RainDesktop/blob/main/LICENSE">MIT license</a></p>
+<p>More free, open source apps by the same author:</p><ul class="fam"><li><a href="https://gonzaroman.github.io/ConnectAndroidMac/">CableToMac</a>: Connect an Android phone to a Mac</li><li><a href="https://gonzaroman.github.io/magic-middle-click/">Magic Middle Click</a>: Middle click for the Magic Mouse</li><li><a href="https://gonzaroman.github.io/acornix/">Acornix</a>: AI app builder and shortcuts for Android</li><li><a href="https://gonzaroman.github.io/superinstall/">SuperInstall</a>: Install any app package on Linux</li><li><a href="https://gonzaroman.github.io/IHMT-MEMORY/">IHMT Memory</a>: Long-term memory for AI coding agents</li></ul><p>RainDesktop is an independent project, not affiliated with Apple. Mac and macOS are trademarks of Apple Inc.</p></div></footer>
+</body>
+</html>
