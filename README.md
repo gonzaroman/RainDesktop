@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/gonzaroman/RainDesktop/releases/latest"><b>Download</b></a> ·
-  macOS 14 Sonoma or later · Apple silicon &amp; Intel · English / Español
+  macOS 14 Sonoma or later · Apple silicon &amp; Intel · English / Español<br>
+  <a href="https://gonzaroman.github.io/RainDesktop/">Website</a> · Guides: <a href="https://gonzaroman.github.io/RainDesktop/rain-wallpaper-mac.html">rain wallpaper on Mac</a>, <a href="https://gonzaroman.github.io/RainDesktop/rain-sounds-mac.html">rain sounds on Mac</a>
 </p>
 
 ![Rain falling behind the windows and bouncing off their title bars](docs/screenshots/rain.png)
