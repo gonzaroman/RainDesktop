@@ -32,7 +32,7 @@ nav .n{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:aut
 .b.f{background:var(--btn);color:var(--btnink)}.b.f:hover{filter:brightness(1.12)}.b.o{color:var(--ink);border-color:var(--line)}.b.o:hover{border-color:var(--link)}
 .acts{display:flex;flex-wrap:wrap;gap:12px}.fine{font-size:15px;color:var(--soft);margin-top:16px}
 section{padding:clamp(52px,8vw,100px) 0}.alt{background:var(--alt)}.big{max-width:19em}.big+p{color:var(--soft);font-size:1.15rem;max-width:38em;margin-top:20px}
-.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row p{color:var(--soft);margin-top:14px}
+.row{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,52px) 0}.row>div{min-width:0}.row p{color:var(--soft);margin-top:14px}
 .row.r{grid-template-columns:7fr 5fr}.row.r>div:first-child{order:2}.row h2{font-size:clamp(1.5rem,2.7vw,2.05rem)}
 .pic img{border-radius:var(--ir);margin-inline:auto}.pic.sh img{box-shadow:0 0 0 1px var(--line),0 18px 50px rgba(0,0,0,.18)}.pic.duo{display:flex;gap:18px;justify-content:center}.pic.duo img{width:min(46%,250px);margin:0}
 .pic:not(.duo) img.p{max-width:min(100%,300px)}
@@ -47,6 +47,9 @@ article h2{font-size:clamp(1.35rem,2.6vw,1.7rem);margin-top:48px}article p,artic
 article h3{margin-top:34px;font-size:1.2rem}
 article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(--line),0 14px 40px rgba(0,0,0,.16)}article img.p{max-width:270px}
 .get{background:var(--alt);border-radius:16px;padding:clamp(24px,4vw,36px)}.get h2{font-size:1.45rem}.get>p{color:var(--soft);margin:10px 0 20px}.get .fine{margin:14px 0 0}.more{padding:40px 0 64px}.more h2{font-size:1.25rem}.more ul{padding-left:1.2em}.more li{margin-top:8px}
+.quick{display:flex;align-items:center;gap:16px;margin-top:28px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--alt)}article .quick p{margin:0;flex:1;font-size:16px;line-height:1.45}article .quick img{margin:0;box-shadow:none;border-radius:10px;flex:none}.quick .b{padding:10px 18px;font-size:16px;white-space:nowrap}
+.vid{display:block;position:relative;margin-top:36px;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#000}.vid img,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.vid svg{position:absolute;inset:0;margin:auto;width:clamp(64px,9vw,104px);transition:transform .2s}.vid:hover svg{transform:scale(1.07)}
+@media(max-width:560px){.quick{flex-wrap:wrap}.quick .b{width:100%;text-align:center}}
 @media(max-width:760px){.row,.row.r,.tiles,.steps,dl{grid-template-columns:1fr}.row.r>div:first-child{order:0}.fam{columns:1}nav{gap:16px}.b{padding:12px 18px}}
 .hero{position:relative;overflow:hidden;background:linear-gradient(#1a1250,#2a1b78 70%,#0d0a26)}.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero header{padding:clamp(28px,6vw,72px) 0 clamp(40px,6vw,72px);text-align:center;position:relative}.hero .lead{margin-inline:auto;color:#cfcbf3}.hero .acts{justify-content:center}.hero .b.o{border-color:#6257b8}
@@ -56,6 +59,7 @@ article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(
 <div class="w"><nav><a class="n" href="./"><img src="icon.png" width="34" height="34" alt="">RainDesktop</a><a href="https://github.com/gonzaroman/RainDesktop">GitHub</a><a href="./#install">Install</a></nav></div>
 <main><article><h1>How to get a rain wallpaper on your Mac</h1>
 <p class="lead">A video of rain looks the same every minute and ignores what's on the screen. RainDesktop draws the rain live over the wallpaper you already have, so the drops can hit your windows and run down them.</p>
+<div class="quick"><img src="icon.png" width="48" height="48" alt=""><p><b>RainDesktop</b> makes it rain on your Mac, behind your windows, with sound. Free, and it asks for no permissions.</p><a class="b f" href="https://github.com/gonzaroman/RainDesktop/releases/latest">Download for Mac</a></div>
 <h2>Turn on the rain</h2>
 <ol><li>Download RainDesktop from the <a href="https://github.com/gonzaroman/RainDesktop/releases/latest">latest release</a>, unzip it and drag it to Applications. You need macOS 14 or later.</li><li>Open it. The first time, macOS blocks it because it isn't notarized by Apple: go to <b>System Settings → Privacy &amp; Security</b> and click <b>Open Anyway</b>.</li><li>Click the cloud in the menu bar to open the panel, and adjust the rain.</li></ol>
 <img src="img/rain-on-mac-desktop.webp" width="1600" height="1000" alt="Live rain over the wallpaper of a Mac, with drops bouncing off the windows" loading="lazy">
@@ -69,7 +73,7 @@ article img{margin:28px auto 0;border-radius:var(--ir);box-shadow:0 0 0 1px var(
 <p>Right-click the cloud to stop the rain. To remove the app, quit it and drag it to the Trash. Your wallpaper doesn't change at any point.</p>
 </article>
 <div class="end"><aside class="get"><h2>Bring the rain to your Mac</h2><p>RainDesktop is free and asks for no permissions.</p><div class="acts"><a class="b f" href="https://github.com/gonzaroman/RainDesktop/releases/latest">Download for Mac</a><a class="b o" href="./">See how it works</a></div><p class="fine">Free and open source. macOS 14 or later, Apple silicon and Intel.</p></aside>
-<div class="more"><h2>More guides</h2><ul><li><a href="rain-sounds-mac.html">How to play rain sounds on a Mac</a></li></ul></div></div></main>
+<div class="more"><h2>More guides</h2><ul><li><a href="rain-sounds-mac.html">How to play rain sounds on a Mac</a></li><li><a href="live-wallpaper-mac.html">How to get a live wallpaper on a Mac</a></li><li><a href="rain-background-for-studying-mac.html">Rain in the background to study or work</a></li></ul></div></div></main>
 <footer><div class="w"><p class="l"><a href="https://github.com/gonzaroman/RainDesktop">GitHub</a><a href="https://github.com/gonzaroman/RainDesktop/issues">Report a problem</a><a href="https://github.com/gonzaroman/RainDesktop/blob/main/LICENSE">MIT license</a></p>
 <p>More free, open source apps by the same author:</p><ul class="fam"><li><a href="https://gonzaroman.github.io/ConnectAndroidMac/">CableToMac</a>: Connect an Android phone to a Mac</li><li><a href="https://gonzaroman.github.io/magic-middle-click/">Magic Middle Click</a>: Middle click for the Magic Mouse</li><li><a href="https://gonzaroman.github.io/acornix/">Acornix</a>: AI app builder and shortcuts for Android</li><li><a href="https://gonzaroman.github.io/superinstall/">SuperInstall</a>: Install any app package on Linux</li><li><a href="https://gonzaroman.github.io/IHMT-MEMORY/">IHMT Memory</a>: Long-term memory for AI coding agents</li></ul><p>RainDesktop is an independent project, not affiliated with Apple. Mac and macOS are trademarks of Apple Inc.</p></div></footer>
 </body>
